@@ -1,0 +1,29 @@
+{% extends "base.html" %}{% from "_card.html" import card %}
+{% block content %}
+<h1>Create your greeting</h1>
+<p>Anyone who has the link can see your card.</p>
+<div class="creator">
+<form id="form" novalidate>
+  <fieldset><legend>Card design</legend>{% for key, name in templates.items() %}
+    <label class="pick"><input type="radio" name="template_key" value="{{ key }}" {% if loop.first %}checked{% endif %}> {{ name }}</label>{% endfor %}
+  </fieldset>
+  <label for="recipient_name">Recipient's name</label>
+  <input id="recipient_name" name="recipient_name" placeholder="Sarah" aria-describedby="e-recipient_name">
+  <small class="error" id="e-recipient_name"></small>
+  <label for="sender_name">Your name</label>
+  <input id="sender_name" name="sender_name" placeholder="John" aria-describedby="e-sender_name">
+  <small class="error" id="e-sender_name"></small>
+  <label for="message">Your message</label>
+  <textarea id="message" name="message" rows="5" placeholder="Wishing you a joyful Christmas!" aria-describedby="count e-message"></textarea>
+  <small id="count">0 / 300</small>
+  <small class="error" id="e-message"></small>
+  <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+</form>
+<div class="preview">
+  {{ card('evergreen', 'your friend', 'you', 'Your message will appear here.', 'preview') }}
+  <p class="error" id="status" role="alert"></p>
+  <button class="btn" id="submit" form="form">Create greeting</button>
+</div>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/create.js') }}"></script>{% endblock %}

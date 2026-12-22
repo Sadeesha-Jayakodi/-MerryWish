@@ -1,0 +1,21 @@
+.env
+.venv/
+__pycache__/
+instance/
+*.db
+
+# Python cache
+*.pyc
+*.pyo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db

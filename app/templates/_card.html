@@ -1,0 +1,10 @@
+{% macro card(key, to, sender, message, id='') %}
+<div class="card {{ key }}" {% if id %}id="{{ id }}"{% endif %}>
+  <div class="art" aria-hidden="true"></div>
+  <p class="wish">Merry Christmas</p>
+  <p class="to">Dear <span data-f="recipient_name">{{ to }}</span></p>
+  <p class="msg" data-f="message">{{ message }}</p>
+  <p class="from">With love, <span data-f="sender_name">{{ sender }}</span></p>
+  <p class="mark">MerryWish</p>
+</div>
+{% endmacro %}

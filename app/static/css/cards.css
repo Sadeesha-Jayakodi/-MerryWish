@@ -1,0 +1,18 @@
+.card{container-type:inline-size;position:relative;aspect-ratio:4/5;width:100%;max-width:420px;margin:auto;text-align:center}
+.card p{position:relative;margin:0;overflow-wrap:anywhere}
+.card{display:flex;flex-direction:column;justify-content:center;gap:2.5cqw;padding:9cqw;overflow:hidden}
+.card .wish{font:700 10cqw/1.1 Playfair,serif}
+.card .to,.card .from{font-size:4.8cqw}
+.card .msg{font-size:4.3cqw;line-height:1.5;white-space:pre-line}
+.card .msg.long{font-size:3.6cqw}
+.card .mark{font-size:3cqw}
+.art{position:absolute;inset:4cqw;pointer-events:none}
+.evergreen{background:#174B3A;color:#FAF8F2}
+.evergreen .wish,.evergreen .mark{color:#D8B56D}
+.evergreen .art{border-bottom:.6cqw solid #D8B56D}
+.evergreen .art::before{content:"✦  ✦  ✦";white-space:pre;color:#D8B56D;font-size:4cqw}
+.snowfall{background:#FAF8F2;color:#26352E;border:1px solid #d9d4c5}
+.snowfall .wish{color:#174B3A}
+.snowfall .art{background:radial-gradient(circle,#a9c1cc 1.4px,transparent 2px) 0 0/17cqw 23cqw,radial-gradient(circle,#c5d5dc 1px,transparent 1.6px) 7cqw 9cqw/13cqw 19cqw}
+.golden_glow{background:radial-gradient(circle at 50% 0,#8d3540,#6B1F2A 65%);color:#EBD4A4}
+.golden_glow .art{border:.5cqw solid #D8B56D;outline:1px solid #D8B56D;outline-offset:-2cqw}

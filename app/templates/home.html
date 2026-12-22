@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% from "_card.html" import card %}
+{% block content %}
+<section class="hero">
+  <div><h1>A Christmas card in your own words</h1>
+  <p>Pick a design, write your wish and send the link. No account needed.</p>
+  <a class="btn" href="/create">Create greeting</a></div>
+  {{ card('evergreen', 'Amma', 'Nimal', 'Wishing you a warm and joyful Christmas, and a bright year ahead.') }}
+</section>
+<h2>Three designs to choose from</h2>
+<div class="gallery">{% for key, name in templates.items() %}
+  <figure>{{ card(key, 'Sarah', 'John', 'May your days be merry and bright.') }}<figcaption>{{ name }}</figcaption></figure>
+{% endfor %}</div>
+<h2>How it works</h2>
+<ol><li>Choose a design.</li><li>Write your names and message.</li><li>Share the link or download the picture.</li></ol>
+{% endblock %}
