@@ -1,0 +1,33 @@
+#Git repository
+.git
+.gitignore
+
+#python virtual environments
+.venv/
+venv/
+
+#Environment secrets
+.env
+.env.*
+
+#Python cache
+__pycache__/
+*.py[cod]
+
+#Test cache and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+#Local databse and instance files
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+#Development dependencies
+requirements-dev.txt
+
+#Operating system files
+.DS_Store
+Thumbs.db
