@@ -13,8 +13,10 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY --chown=app:app app/ ./app/
+COPY --chown=app:app public/ ./public/
 COPY --chown=app:app wsgi.py .
 COPY --chown=app:app migrations/ ./migrations/
+
 
 
 RUN mkdir -p /app/instance && chown app:app /app/instance

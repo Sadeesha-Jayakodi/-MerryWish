@@ -10,7 +10,10 @@ def create_app(overrides=None):
     from .routes.errors import register_errors
     from .routes.pages import pages
 
-    app = Flask(__name__)
+    app = Flask(
+         __name__,
+        static_folder="../public/static",
+        static_url_path="/static")
     app.config.from_object(Config)
     app.config.update(overrides or {})
 
